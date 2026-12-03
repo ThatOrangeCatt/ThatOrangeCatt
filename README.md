@@ -2,7 +2,6 @@
 
 <div align="center">
  <img src="e40340d8f43b762dda8fdb3bc5a666c5.jpg" width="700"/></td>
-
 <hr />
     
  <div align="center"> 
@@ -19,7 +18,7 @@
     &nbsp; &nbsp;
            <p>  I warm up if we get to know eachother ! bmf !!
             <p> Basic DNI criteria 
-      <p> selfshipping/selfship(?) 
+      <p> selfshipping/selfship(not rlly..?)
     <p> informal humor/remarks. slightly-nsfw purely as jokes
     </details>
 <br>
@@ -39,6 +38,7 @@
        <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ tags -463dfc?style=for-the-badge"></a> </summary>
    <div align="center">
     &nbsp; &nbsp;
+
   <p align="center"> <a href="https://github.com/title-town"><img src="https://img.shields.io/badge/pony town's grace wrenwood ⁠♡⁠♡-969da2?style=flat"></a> 
 
  <p align="center"> <a href="https://github.com/pt-loveforfictional"><img src="https://img.shields.io/badge/grᥲᥴᥱ ᥲshᥴroft ყυmᥱ [rᥱ] ⁠♡⁠♡-969da2?style=flat"></a> 
@@ -50,6 +50,8 @@
 <p align="center"> <a href="https://github.com/ponytownyumeshippers"><img src="https://img.shields.io/badge/Grace Ashcroft's YUME ♡⁠♡-969da2?style=flat"></a> 
 
 <p align="center"> <a href="https://github.com/cosplaytown"><img src="https://img.shields.io/badge/ponytown's grace ashcroft (re:requiem) ♡⁠♡-969da2?style=flat"></a>
+  &nbsp;
+   <p align="center"> <a href="https://github.com/pt-everypony"><img src="https://img.shields.io/badge/ Shion Tatsunami ⁠♡⁠♡-ae2b26?style=flat"></a> 
     </details>
 <br>
 
