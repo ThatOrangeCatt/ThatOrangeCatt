@@ -13,7 +13,7 @@
  <p> ───────────────
 
 <p> <div align="center"> <details> 
-       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ BYI & About me -463dfc?style=for-the-badge"></a> </summary>
+       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ BYI -463dfc?style=for-the-badge"></a> </summary>
    <div align="center">
     &nbsp; &nbsp;
                <p>  I warm up if we get to know more ! need friends in fnd #hmu 
