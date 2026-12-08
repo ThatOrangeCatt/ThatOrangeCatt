@@ -7,30 +7,30 @@
  <div align="center"> 
         <p> ───────────────
     <p> Xyumi . Yuumi 
-    <p> she/her/any . 7teen
-      <p> socially   awkward . standoffish 
-      <p> int: ADwD, Saihate, Resident Evil, chiikawa etc.
-                <p> ───────────────
+    <p> she/her or any . 7teen
+     <p> digi-artist , crafter & oshikatsu 
+   <p> shy & socially  awkward - standoffish
+ <p> ───────────────
 
 <p> <div align="center"> <details> 
-       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ BYI -463dfc?style=for-the-badge"></a> </summary>
+       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ BYI & About me -463dfc?style=for-the-badge"></a> </summary>
    <div align="center">
     &nbsp; &nbsp;
-           <p>  I warm up if we get to know eachother ! bmf !!
-            <p> Basic DNI criteria 
-      <p> selfshipping/selfship(not rlly..?)
-    <p> informal humor/remarks. slightly-nsfw purely as jokes
-    </details>
-<br>
-
-
-
-<p> <div align="center"> <details> 
-       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ PT -463dfc?style=for-the-badge"></a> </summary>
+               <p>  I warm up if we get to know more ! need friends in fnd #hmu 
+ <p> W2I , C+H always welcome . rp/troll = I hide          
+     <p> Basic DNI criteria & dni people against my f/os, favs
+    <p> online humor/remarks. slight-nsfw purely for humor & only towards fictional.
+      <p> <div align="center"> <details> 
+       <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ Interests -463dfc?style=for-the-badge"></a> </summary>
    <div align="center">
-    &nbsp; &nbsp;
-    <p> C+H ok & always ^_^
-  <p> no rp/troll . ill hide u 
+    &nbsp; &nbsp; 
+             <p> ───────────────
+ <p>   <img src="casper" width="40">  ᴀ ᴅᴀᴛᴇ ᴡɪᴛʜ ᴅᴇᴀᴛʜ - Casper Grim 🌻x🐦‍⬛ [🔄️❌]
+<p>   <img src="shion" width="50">  ꜱᴀɪʜᴀᴛᴇ ꜱᴛᴀᴛɪᴏɴ - Shion Tatsunami
+        <p>   <img src="grace" width="50"> ʀᴇꜱɪᴅᴇɴᴛ ᴇᴠɪʟ - Grace Ashcroft & Leon f/o
+          <p>   <img src="hachiware" width="50">  ᴄʜɪɪᴋᴀᴡᴀ - Hachiware, Siren oshi
+            <p>  ... and more
+                         <p> ───────────────
     </details>
 <br>
 
