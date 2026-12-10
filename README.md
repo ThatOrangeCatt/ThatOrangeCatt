@@ -18,7 +18,7 @@
     &nbsp; &nbsp;
                <p>  I warm up if we get to know more ! need friends in fnd #hmu 
  <p> W2I , C+H always welcome . rp/troll = I hide          
-     <p> Basic DNI criteria & dni people against my f/os, favs
+     <p> Basic DNI criteria
     <p> online humor/remarks. slight-nsfw purely for humor & only towards fictional.
       <p> <div align="center"> <details> 
        <summary><ins></ins>  <p align="center"><img src="https://img.shields.io/badge/ Interests -463dfc?style=for-the-badge"></a> </summary>
