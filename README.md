@@ -25,11 +25,11 @@
    <div align="center">
     &nbsp; &nbsp; 
              <p> ───────────────
- <p>   <img src="casper" width="40">  ᴀ ᴅᴀᴛᴇ ᴡɪᴛʜ ᴅᴇᴀᴛʜ - Casper Grim 🌻x🐦‍⬛ [🔄️❌]
+ <p>   <img src="casper" width="40">  ᴀ ᴅᴀᴛᴇ ᴡɪᴛʜ ᴅᴇᴀᴛʜ - Casper 🌻x🐦‍⬛ 
 <p>   <img src="shion" width="50">  ꜱᴀɪʜᴀᴛᴇ ꜱᴛᴀᴛɪᴏɴ - Shion Tatsunami
         <p>   <img src="grace" width="50"> ʀᴇꜱɪᴅᴇɴᴛ ᴇᴠɪʟ - Grace Ashcroft & Leon f/o
           <p>   <img src="hachiware" width="50">  ᴄʜɪɪᴋᴀᴡᴀ - Hachiware, Siren oshi
-            <p>  ... and more
+            <p>  ... etc 
                          <p> ───────────────
     </details>
 <br>
