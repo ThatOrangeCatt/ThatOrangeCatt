@@ -52,6 +52,7 @@
 <p align="center"> <a href="https://github.com/cosplaytown"><img src="https://img.shields.io/badge/ponytown's grace ashcroft (re:requiem) ♡⁠♡-969da2?style=flat"></a>
   &nbsp;
    <p align="center"> <a href="https://github.com/pt-everypony"><img src="https://img.shields.io/badge/ Shion Tatsunami ⁠♡⁠♡-ae2b26?style=flat"></a> 
+        <p align="center"> <a href="https://github.com/Knox-Event"><img src="https://img.shields.io/badge/ Grim Casper ⁠♡⁠♡-463dfc?style=flat"></a> 
     </details>
 <br>
 
